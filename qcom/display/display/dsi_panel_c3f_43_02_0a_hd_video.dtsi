@@ -35,8 +35,8 @@
 		qcom,dsi-supported-dfps-list = <120 90 60>;
 		qcom,platform-reset-gpio-always-on;
 		qcom,mdss-dsi-reset-sequence = <0 5>, <1 5>, <0 5>, <1 10>;
-		qcom,mdss-pan-physical-width-dimension = <703>;
-		qcom,mdss-pan-physical-height-dimension = <1600>;
+		qcom,mdss-pan-physical-width-dimension = <70>;
+		qcom,mdss-pan-physical-height-dimension = <160>;
 		qcom,mdss-dsi-display-timings {
 			timing@0 {
 				qcom,mdss-dsi-panel-width = <720>;
