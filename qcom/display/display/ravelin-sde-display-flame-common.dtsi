@@ -171,6 +171,13 @@
 			&dsi_panel_c3f_43_02_0g_hd_video>;
 	};
 
+	xiaomi-touch {
+		panel-primary = <&dsi_panel_c3f_43_02_0a_hd_video
+			&dsi_panel_c3f_37_02_0b_hd_video
+			&dsi_panel_c3f_46_03_0c_hd_video
+			&dsi_panel_c3f_35_02_0d_hd_video
+			&dsi_panel_c3f_43_02_0g_hd_video>;
+	};
 };
 
 &dsi_ft8726_fhd_plus_90_video {

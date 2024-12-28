@@ -15,14 +15,6 @@
  * more details.
  *
  */
-&soc {
-	xiaomi_touch {
-		status = "okay";
-		compatible = "xiaomi-touch";
-		touch,name = "xiaomi-touch";
-	};
-};
-
 &qupv3_se1_spi {
 	status = "ok";
 	qcom,xfer-timeout-offset = <2500>;
