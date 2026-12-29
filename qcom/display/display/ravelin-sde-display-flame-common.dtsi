@@ -254,10 +254,14 @@
 				  <&dsi_panel_c3f_43_02_0g_hd_video>;
 };
 
+/*
+ * The touchscreen is on qupv3_se1_spi. Both controllers drive the same SE, and
+ * whichever probes first takes GPIO 10 and 11, so keep this one off.
+ */
 &qupv3_se1_i2c {
 	#address-cells = <0x01>;
 	#size-cells = <0x00>;
-	status = "ok";
+	status = "disabled";
 	qcom,i2c-touch-active = "focaltech,fts_ts";
 
 	focaltech@38 {
