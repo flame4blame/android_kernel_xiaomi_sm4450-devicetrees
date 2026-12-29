@@ -17,6 +17,15 @@
 	status = "disabled";
 };
 
+/* GPIO 99 drives the FS15xx amplifier here, not a WSA one */
+&wsa_spkr_en1 {
+	status = "disabled";
+};
+
+&wsa_spkr_en2 {
+	status = "disabled";
+};
+
 &wcd937x_codec {
 	qcom,cdc-micbias1-mv = <2700>;
 	qcom,cdc-micbias2-mv = <2700>;
