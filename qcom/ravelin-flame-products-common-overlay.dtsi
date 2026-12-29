@@ -7,6 +7,28 @@
 #include "ravelin-flame-charger-overlay.dtsi"
 #include "ravelin-flame-fingerprint-overlay.dtsi"
 
+/*
+ * The QRD PM8010 camera PMICs are not populated. Leaving them enabled claims
+ * GPIO 29, which the camera sensors and the speaker amplifier need.
+ */
+&qupv3_se8_i2c {
+	pm8010m@8 {
+		status = "disabled";
+	};
+
+	pm8010m@9 {
+		status = "disabled";
+	};
+
+	pm8010n@c {
+		status = "disabled";
+	};
+
+	pm8010n@d {
+		status = "disabled";
+	};
+};
+
 &ufshc_mem {
 	qcom,ufs-dev-revert;
 };
