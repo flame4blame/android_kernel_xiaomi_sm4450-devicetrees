@@ -281,6 +281,11 @@ RAVELIN_4GB_BOARDS += \
 parrot-dtb-$(CONFIG_ARCH_RAVELIN) += \
 	$(call add-overlays, $(RAVELIN_BOARDS),$(RAVELIN_BASE_DTB)) \
 	$(call add-overlays, $(RAVELIN_4GB_BOARDS),$(RAVELIN_4GB_BASE_DTB))
+
+# Flame
+parrot-dtb-$(CONFIG_ARCH_RAVELIN) += ravelin-flame-base.dtb ravelin-flame-4gb-base.dtb \
+	ravelin-flame-overlay.dtbo ravelin-flame-4gb-overlay.dtbo
+
 parrot-overlays-dtb-$(CONFIG_ARCH_RAVELIN) += $(RAVELIN_BOARDS) $(RAVELIN_BASE_DTB) $(RAVELIN_4GB_BOARDS) $(RAVELIN_4GB_BASE_DTB)
 dtb-y += $(parrot-dtb-y)
 

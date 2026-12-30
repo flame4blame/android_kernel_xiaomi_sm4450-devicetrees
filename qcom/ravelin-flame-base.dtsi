@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Xiaomi Flame base.
+ */
+
+#include "ravelin-xiaomi-common-base.dtsi"
+#include "ravelin-xiaomi-legacy-memory.dtsi"
+
+&mpss_mem {
+	reg = <0x0 0x8a000000 0x0 0xda00000>;
+};
