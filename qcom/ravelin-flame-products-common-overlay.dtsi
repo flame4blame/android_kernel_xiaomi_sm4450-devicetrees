@@ -36,3 +36,10 @@
 &usb2_phy0 {
 	qcom,param-override-seq = <0x86 0x6c 0xcb 0x70 0x1d 0x74 0x03 0x78>;
 };
+
+/* GPIO 12 powers the camera focus motor on flame, as in the stock dtbo */
+&display_panel_extvdd {
+	/delete-property/ gpio;
+	/delete-property/ pinctrl-names;
+	/delete-property/ pinctrl-0;
+};
