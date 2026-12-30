@@ -8,3 +8,4 @@ dtbo-$(CONFIG_ARCH_RAVELIN) += raveline-camera.dtbo
 dtbo-$(CONFIG_ARCH_RAVELIN) += raveline-camera-sensor-idp.dtbo
 dtbo-$(CONFIG_ARCH_RAVELIN) += raveline-camera-sensor-qrd.dtbo
 dtbo-$(CONFIG_ARCH_RAVELIN) += raveline-camera-sensor-iot.dtbo
+dtbo-$(CONFIG_ARCH_RAVELIN) += ravelin-camera-sensor-flame.dtbo
